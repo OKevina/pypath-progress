@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-04T09:30:35.122Z",
-  "xp": 146,
-  "eloRating": 815,
+  "updatedAt": "2026-12-04T09:35:06.418Z",
+  "xp": 197,
+  "eloRating": 780,
   "currentStreak": 1,
-  "completedCount": 2,
+  "completedCount": 3,
   "total": 434,
   "completed": [
     {
@@ -16,6 +16,12 @@
       "orderIndex": 2,
       "title": "Add Two Numbers",
       "category": "math",
+      "difficulty": "easy"
+    },
+    {
+      "orderIndex": 3,
+      "title": "Store and Reuse a Variable",
+      "category": "basics",
       "difficulty": "easy"
     }
   ]
