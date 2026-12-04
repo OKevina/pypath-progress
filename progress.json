@@ -1,15 +1,21 @@
 {
-  "updatedAt": "2026-12-04T09:26:43.128Z",
-  "xp": 98,
-  "eloRating": 825,
+  "updatedAt": "2026-12-04T09:30:35.122Z",
+  "xp": 146,
+  "eloRating": 815,
   "currentStreak": 1,
-  "completedCount": 1,
+  "completedCount": 2,
   "total": 434,
   "completed": [
     {
       "orderIndex": 1,
       "title": "Print a Greeting",
       "category": "basics",
+      "difficulty": "easy"
+    },
+    {
+      "orderIndex": 2,
+      "title": "Add Two Numbers",
+      "category": "math",
       "difficulty": "easy"
     }
   ]
