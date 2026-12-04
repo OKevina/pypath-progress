@@ -8,11 +8,11 @@ _Auto-updated by [PyPath](https://github.com/OKevina/PyPath) after each solved c
 
 | Metric | Value |
 |--------|-------|
-| ✅ Challenges solved | **4 / 434** |
-| ✦ XP | **257** |
-| ♟ Elo | **770** |
+| ✅ Challenges solved | **5 / 434** |
+| ✦ XP | **306** |
+| ♟ Elo | **785** |
 | 🔥 Streak | **1** |
-| 🕒 Last updated | 2026-12-04T09:38:05.063Z |
+| 🕒 Last updated | 2026-12-04T09:40:24.937Z |
 
 💾 Solutions are archived in the [`solutions/`](solutions/) folder.
 
@@ -23,3 +23,4 @@ _Auto-updated by [PyPath](https://github.com/OKevina/PyPath) after each solved c
 | 2 | Add Two Numbers | math | easy |
 | 3 | Store and Reuse a Variable | basics | easy |
 | 4 | Even or Odd | math | easy |
+| 5 | Sum From One To N | math | easy |
