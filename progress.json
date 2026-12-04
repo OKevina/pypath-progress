@@ -1,45 +1,15 @@
 {
-  "updatedAt": "2026-06-18T11:52:42.757Z",
-  "xp": 506,
-  "eloRating": 940,
-  "currentStreak": 2,
-  "completedCount": 6,
+  "updatedAt": "2026-12-04T09:26:43.128Z",
+  "xp": 98,
+  "eloRating": 825,
+  "currentStreak": 1,
+  "completedCount": 1,
   "total": 434,
   "completed": [
     {
       "orderIndex": 1,
       "title": "Print a Greeting",
       "category": "basics",
-      "difficulty": "easy"
-    },
-    {
-      "orderIndex": 2,
-      "title": "Add Two Numbers",
-      "category": "math",
-      "difficulty": "easy"
-    },
-    {
-      "orderIndex": 3,
-      "title": "Store and Reuse a Variable",
-      "category": "basics",
-      "difficulty": "easy"
-    },
-    {
-      "orderIndex": 4,
-      "title": "Even or Odd",
-      "category": "math",
-      "difficulty": "easy"
-    },
-    {
-      "orderIndex": 5,
-      "title": "Sum From One To N",
-      "category": "math",
-      "difficulty": "easy"
-    },
-    {
-      "orderIndex": 6,
-      "title": "Sum a List of Numbers",
-      "category": "lists",
       "difficulty": "easy"
     }
   ]
